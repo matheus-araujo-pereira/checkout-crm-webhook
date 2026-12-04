@@ -2,6 +2,14 @@
 
 Showcase full-stack em **português (pt-BR)** voltado para operações de **páginas de vendas, funis de conversão, gateways de pagamento e automação de CRM**. Demonstra, ponta a ponta, captura de leads no pré-checkout com atribuição UTM, ingestão segura e **idempotente** de webhooks assinados com **HMAC-SHA256**, segmentação automática de contatos e linha do tempo auditável — pronto para apresentação em portfólio e propostas técnicas (ex.: projetos no 99Freelas).
 
+## Demo ao Vivo / Deploy na Vercel
+
+- **Aplicação em produção (Vercel):** https://checkout-crm-webhook.vercel.app
+- **Health Check (`/api/health`):** https://checkout-crm-webhook.vercel.app/api/health
+- **Repositório (GitHub):** https://github.com/matheus-araujo-pereira/checkout-crm-webhook
+
+> A vitrine executa em modo autossuficiente (`APP_MODE=demo_vitrine`) direto na Vercel, pronta para testar captura pré-checkout, assinatura HMAC-SHA256, bloqueio de duplicatas por idempotência, segmentação CRM e reset dos dados sem precisar configurar credenciais externas.
+
 ---
 
 ## Principais Capacidades
